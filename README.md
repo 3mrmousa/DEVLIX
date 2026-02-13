@@ -1,36 +1,49 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+## 🧠 About Devlix
 
-## Getting Started
+**Devlix** is a modern, developer-focused blog application built with **Next.js App Router** and powered by the **DEV.to Public API**.  
+It’s designed to deliver a fast, clean, and distraction-free reading experience while showcasing modern Next.js patterns and best practices.
 
-First, run the development server:
+The project focuses on **server-first rendering**, **URL-based filtering**, and **performance-friendly UI**, making it both a practical learning project and a solid portfolio piece.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+---
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🚀 Features
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- 📚 Browse top, fresh, and trending developer articles  
+- 🏷️ Filter posts by tags and state using URL search params  
+- 📄 Paginated content for better performance and UX  
+- 👤 View author profiles and article details  
+- ⚡ Built with Server Components for optimized rendering  
+- 🎨 Clean, responsive UI with Tailwind CSS  
+- 🌙 Light / Dark mode support  
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+## 🛠️ Tech Stack
 
-To learn more about Next.js, take a look at the following resources:
+- **Framework:** Next.js (App Router)
+- **Language:** TypeScript
+- **Styling:** Tailwind CSS
+- **Data Source:** DEV.to Public API
+- **Rendering:** Server Components & async data fetching
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+---
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 🎯 Purpose
 
-## Deploy on Vercel
+This project was built for **learning and practice**, focusing on:
+- Understanding the Next.js App Router
+- Working with external APIs in a server-first approach
+- Building scalable UI with reusable components
+- Implementing clean UX patterns for content-heavy apps
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+---
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 🔗 Resources
+
+- 📘 [DEV.to API Documentation](https://developers.forem.com/api)
+- 🚀 Explore the blog inside the app
+
+---
+
+> ⚠️ This project is for educational and portfolio purposes and uses public data provided by DEV.to.
