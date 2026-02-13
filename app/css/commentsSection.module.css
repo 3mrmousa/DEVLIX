@@ -1,0 +1,32 @@
+@reference "tailwindcss";
+
+.article :global(.ltag__link) {
+  @apply flex gap-10 items-center border border-zinc-500 my-5 px-5 py-2 rounded-2xl shadow-2xl;
+}
+
+.article :global(.ltag__link__pic) {
+  @apply w-15;
+}
+.article :global(.ltag__link__pic img) {
+  @apply rounded-full;
+}
+
+.article :global(.ltag__link h2) {
+  @apply text-lg;
+}
+.article :global(.ltag__link h3) {
+  @apply text-sm;
+}
+
+.article :global(.ltag__link .ltag__link__taglist) {
+  @apply text-sm flex gap-2;
+}
+
+
+.article :global(.article-body-image-wrapper img) {
+  @apply w-50;
+}
+
+.article :global(h1) {
+  @apply text-3xl;
+}
